@@ -30,6 +30,8 @@ An example of such an embed:
 
 ![Anmerkung 2020-07-18 113948](https://user-images.githubusercontent.com/32235074/87849758-68d6d180-c8eb-11ea-81dd-c27f6d1aec1b.jpg)
 
+## Other
+
 ### `!color [amt] [tolerance]`
 
 The color command is particularly useful in web-development or other design-related tasks, where one might want to generate a color scheme based on a given image. In its default configuration it returns a palette of 4 colors, which can be changed by entering the `amt` parameter and uses a tolerance of 9. Increasing the tolerance will eliminate a larger amount of similar colors, and return a more contrasting color palette.
