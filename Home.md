@@ -4,12 +4,11 @@ Melon is a Discord server utility bot by @Dan6erbond fully-featured with reactio
 
 ## Table Of Contents
 
-* General Utilities
+* [[General Utilities]]
   - Messages
-  - Games
   - User Information
   - Other
-* Poll Features
-* Reaction Roles
-* Melons
+* [[Poll Features]]
+* [[Reaction Roles]]
+* [[Melons]]
   - Custom Guild Melons
