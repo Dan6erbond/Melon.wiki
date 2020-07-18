@@ -1,5 +1,3 @@
-# General Utilities
-
 Melon comes with a collection of general utility-based commands detailed in this section of the wiki.
 
 ## Messages
