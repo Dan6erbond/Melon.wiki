@@ -1,4 +1,4 @@
-* General Utilities
-* Poll Features
-* Reaction Roles
-* Melons
+* [General Utilities](General-Utilities)
+* [Poll Features](Poll-Features)
+* [Reaction Roles](Reaction-Roles)
+* [Melons](Melons)
